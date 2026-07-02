@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing — Anvil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="pricing">
+<div id="site-header"></div>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Pricing</span>
+    <h1>Buy it once. It's yours.</h1>
+    <p class="lead">A one-time license, not a subscription. Free updates within your major version. Optional add-ons only if you want them.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:36px">
+  <div class="container">
+    <div class="price-grid">
+      <div class="tier">
+        <div class="tname">Solo</div>
+        <div class="tdesc">For a single owner-operator running the essentials.</div>
+        <div class="amt">$149</div>
+        <div class="once">one-time · 1 seat</div>
+        <a class="btn btn-ghost btn-block" href="download.html">Get Solo</a>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> CRM, POS, catalog, quoting</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> AI agent with local Ollama models</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Install plugins from the catalog</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Local data, offline mode</li>
+        </ul>
+      </div>
+
+      <div class="tier pop">
+        <div class="flag">Most popular</div>
+        <div class="tname">Pro</div>
+        <div class="tdesc">For owners who want the full agent and to build their own.</div>
+        <div class="amt">$349</div>
+        <div class="once">one-time · 3 seats</div>
+        <a class="btn btn-accent btn-block" href="download.html">Get Pro</a>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Everything in Solo</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Autonomous actions + cloud model routing</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Built-in dev environment + SDK</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Publish and sell on the marketplace</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Priority updates</li>
+        </ul>
+      </div>
+
+      <div class="tier">
+        <div class="tname">Business</div>
+        <div class="tdesc">For teams that need seats, admin, and support.</div>
+        <div class="amt">$899</div>
+        <div class="once">one-time · 10 seats</div>
+        <a class="btn btn-ghost btn-block" href="download.html">Get Business</a>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Everything in Pro</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Team roles + admin controls</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Encrypted cloud sync add-on ready</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Priority support</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="center muted" style="margin-top:34px;font-size:14px">All plans include a 14-day free trial. Prices are placeholders for the mockup.</p>
+  </div>
+</section>
+
+<section class="band section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Common questions</span>
+      <h2>How the license works</h2>
+    </div>
+    <div class="grid grid-2" style="max-width:840px;margin:0 auto">
+      <div class="card"><h3>Is it really one-time?</h3><p>Yes. You buy your version and own it. Major upgrades (v2, v3) are optional paid upgrades — never a forced subscription.</p></div>
+      <div class="card"><h3>Do I need the cloud?</h3><p>No. Anvil runs fully local with Ollama. Cloud models are opt-in, using your own API key.</p></div>
+      <div class="card"><h3>What about my data?</h3><p>It lives on your device. Nothing leaves unless you enable a cloud model or the optional sync add-on.</p></div>
+      <div class="card"><h3>Can I sell plugins?</h3><p>On Pro and above. You set the price; Anvil takes a small share of each sale.</p></div>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catalog — Anvil plugin marketplace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="catalog">
+<div id="site-header"></div>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Marketplace</span>
+    <h1>The plugin catalog</h1>
+    <p class="lead">248 plugins built by Anvil and the community. Install them into your app, or publish your own and earn on every sale.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:32px">
+  <div class="container">
+    <div class="catalog-wrap">
+      <aside class="filters">
+        <div class="searchbox">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="catalog-search" placeholder="Search plugins">
+        </div>
+        <div class="filter-group">
+          <h5>Category</h5>
+          <label><input type="checkbox" class="filter-cat" value="vertical"> Verticals</label>
+          <label><input type="checkbox" class="filter-cat" value="integration"> Integrations</label>
+          <label><input type="checkbox" class="filter-cat" value="automation"> Automation</label>
+          <label><input type="checkbox" class="filter-cat" value="utility"> Utilities</label>
+        </div>
+        <div class="filter-group">
+          <h5>Trust tier</h5>
+          <label><input type="checkbox"> First-party</label>
+          <label><input type="checkbox"> Verified seller</label>
+          <label><input type="checkbox"> Community</label>
+        </div>
+        <div class="filter-group">
+          <h5>Price</h5>
+          <label><input type="checkbox"> Free</label>
+          <label><input type="checkbox"> Paid</label>
+        </div>
+      </aside>
+
+      <div>
+        <div class="plugin-grid">
+          <article class="plugin" data-cat="vertical" data-name="3D Print Shop" data-desc="filament pricing print-time quoting job queue">
+            <div class="plugin-top"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="14" width="12" height="8"/><path d="M6 14V4h12v10M9 4V2M15 4V2"/></svg></div><span class="badge-tier tier-first">First-party</span></div>
+            <h3>3D Print Shop</h3><div class="by">by Anvil</div>
+            <p class="desc">Filament pricing, print-time quoting, and a live job queue for makers.</p>
+            <div class="plugin-foot"><span class="rating"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.6.6-5.8 5 1.8 7.4L12 18l-6.4 3.9 1.8-7.4-5.8-5 7.6-.6z"/></svg>4.9 · 1.2k</span><span class="price">$49</span></div>
+          </article>
+
+          <article class="plugin" data-cat="vertical" data-name="Trade Job Quoter" data-desc="on-site estimates plumbers electricians">
+            <div class="plugin-top"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a4 4 0 0 0-5.6 5.6l-6.4 6.4 2 2 6.4-6.4a4 4 0 0 0 5.6-5.6l-2.5 2.5-2-2z"/></svg></div><span class="badge-tier tier-verified">Verified</span></div>
+            <h3>Trade Job Quoter</h3><div class="by">by M. Patel</div>
+            <p class="desc">On-site estimates for plumbers and electricians, with labor and parts.</p>
+            <div class="plugin-foot"><span class="rating"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.6.6-5.8 5 1.8 7.4L12 18l-6.4 3.9 1.8-7.4-5.8-5 7.6-.6z"/></svg>4.7 · 830</span><span class="price">$29</span></div>
+          </article>
+
+          <article class="plugin" data-cat="integration" data-name="Shopify Sync" data-desc="two-way catalog order sync store ecommerce">
+            <div class="plugin-top"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div><span class="badge-tier tier-verified">Verified</span></div>
+            <h3>Shopify Sync</h3><div class="by">by Reef Labs</div>
+            <p class="desc">Two-way catalog and order sync with your online store.</p>
+            <div class="plugin-foot"><span class="rating"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.6.6-5.8 5 1.8 7.4L12 18l-6.4 3.9 1.8-7.4-5.8-5 7.6-.6z"/></svg>4.8 · 2.1k</span><span class="price">Free</span></div>
+          </article>
+
+          <article class="plugin" data-cat="vertical" data-name="Salon Booking" data-desc="appointments reminders repeat client memory">
+            <div class="plugin-top"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3v6a6 6 0 0 0 12 0V3M6 21v-6a6 6 0 0 1 12 0v6"/></svg></div><span class="badge-tier tier-community">Community</span></div>
+            <h3>Salon Booking</h3><div class="by">by hairbyjo</div>
+            <p class="desc">Appointments, reminders, and repeat-client memory for studios.</p>
+            <div class="plugin-foot"><span class="rating"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.6.6-5.8 5 1.8 7.4L12 18l-6.4 3.9 1.8-7.4-5.8-5 7.6-.6z"/></svg>4.5 · 340</span><span class="price">$19</span></div>
+          </article>
+
+          <article class="plugin" data-cat="automation" data-name="Follow-up Autopilot" data-desc="agent drafts schedules quote follow-ups">
+            <div class="plugin-top"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8V4M8 2h8"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></svg></div><span class="badge-tier tier-first">First-party</span></div>
+            <h3>Follow-up Autopilot</h3><div class="by">by Anvil</div>
+            <p class="desc">The agent drafts and schedules quote follow-ups automatically.</p>
+            <div class="plugin-foot"><span class="rating"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.6.6-5.8 5 1.8 7.4L12 18l-6.4 3.9 1.8-7.4-5.8-5 7.6-.6z"/></svg>4.9 · 970</span><span class="price">$39</span></div>
+          </article>
+
+          <article class="plugin" data-cat="integration" data-name="QuickBooks Bridge" data-desc="push invoices payments accounting">
+            <div class="plugin-top"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><span class="badge-tier tier-verified">Verified</span></div>
+            <h3>QuickBooks Bridge</h3><div class="by">by Northwind</div>
+            <p class="desc">Push invoices and recorded payments to your accounting.</p>
+            <div class="plugin-foot"><span class="rating"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.6.6-5.8 5 1.8 7.4L12 18l-6.4 3.9 1.8-7.4-5.8-5 7.6-.6z"/></svg>4.6 · 1.5k</span><span class="price">$25</span></div>
+          </article>
+
+          <article class="plugin" data-cat="utility" data-name="Label & Barcode" data-desc="print labels barcodes inventory sku">
+            <div class="plugin-top"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M7 8v8M10 8v8M14 8v8M17 8v8"/></svg></div><span class="badge-tier tier-community">Community</span></div>
+            <h3>Label & Barcode</h3><div class="by">by printhead</div>
+            <p class="desc">Print labels and barcodes for inventory and SKUs.</p>
+            <div class="plugin-foot"><span class="rating"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.6.6-5.8 5 1.8 7.4L12 18l-6.4 3.9 1.8-7.4-5.8-5 7.6-.6z"/></svg>4.4 · 210</span><span class="price">Free</span></div>
+          </article>
+
+          <article class="plugin" data-cat="automation" data-name="Review Requester" data-desc="ask happy customers reviews automation">
+            <div class="plugin-top"><div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 6.9 7.6.6-5.8 5 1.8 7.4L12 18l-6.4 3.9 1.8-7.4-5.8-5 7.6-.6z"/></svg></div><span class="badge-tier tier-verified">Verified</span></div>
+            <h3>Review Requester</h3><div class="by">by Loop</div>
+            <p class="desc">Automatically ask happy customers for a review after a sale.</p>
+            <div class="plugin-foot"><span class="rating"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.6.6-5.8 5 1.8 7.4L12 18l-6.4 3.9 1.8-7.4-5.8-5 7.6-.6z"/></svg>4.7 · 640</span><span class="price">$15</span></div>
+          </article>
+        </div>
+
+        <div style="margin-top:26px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 32px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;box-shadow:var(--shadow)">
+          <div>
+            <h3 style="margin-bottom:4px">Built something useful?</h3>
+            <p style="font-size:15px">Publish it to the catalog, set your price, and earn on every install.</p>
+          </div>
+          <a class="btn btn-primary" href="learn.html">Become a seller</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="script.js"></script>
+</body>
+</html>
